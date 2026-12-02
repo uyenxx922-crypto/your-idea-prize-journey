@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Journey architecture
+- Keep journey copy and support URLs in a browser-safe data module so staff can update offerings without changing interaction code.
+- Use validated index search parameters for branch deep links; the journey remains a single page and never infers competition results.
+- Use IntersectionObserver for reversible natural-scroll progress and CSS reduced-motion rules for accessible animation.
